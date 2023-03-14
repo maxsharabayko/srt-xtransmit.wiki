@@ -6,4 +6,4 @@ Available pages:
 
 - [Use Cases](./UseCases)
 
-- [Examples-for-SRT-Bonding-Using-srt-xtransmit](../Examples-for-SRT-Bonding-Using-srt-xtransmit)
+- [Examples-for-SRT-Bonding-Using-srt-xtransmit](./Examples-for-SRT-Bonding-Using-srt-xtransmit)
